@@ -1,0 +1,32 @@
+.container {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+}
+
+h1 {
+  color: #1a73e8;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.box {
+  margin-top: 25px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
